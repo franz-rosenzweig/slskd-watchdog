@@ -1,0 +1,9 @@
+settings.env
+.env
+*.key
+state/
+*.json
+*.log
+__pycache__/
+*.pyc
+.venv/
